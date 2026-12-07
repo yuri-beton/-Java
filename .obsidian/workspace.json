@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "Задания/Задание 1 - Циклы.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Задание 1 - Циклы"
             }
           }
         ],
@@ -156,7 +156,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
+                "file": "Задания/Задание 1 - Циклы.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -175,7 +175,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "README.md",
+                "file": "Задания/Задание 1 - Циклы.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -218,7 +218,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "Задания/Задание 1 - Циклы.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -247,8 +247,10 @@
   },
   "active": "5579f3c58287cdca",
   "lastOpenFiles": [
-    "4 Циклы.md",
     "README.md",
+    "Задания/Задание 1 - Циклы.md",
+    "Задания",
+    "4 Циклы.md",
     "Welcome.md",
     "3 Списки.md",
     "2 Условные конструкции.md",
